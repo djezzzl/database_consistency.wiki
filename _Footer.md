@@ -1,0 +1,2 @@
+If the project helps you or your organization, I would be very grateful if you [contribute](https://github.com/djezzzl/database_consistency#contributing) or [donate](https://opencollective.com/database_consistency#support).
+Your support is an incredible motivation and the biggest reward for my hard work.
