@@ -10,3 +10,13 @@
   * [Overcommit](overcommit)
 * Checkers
   * [ColumnPresenceChecker](columnpresencechecker)
+  * [LengthConstraintChecker](lengthconstraintchecker)
+  * [NullConstraintChecker](nullconstraintchecker)
+  * [UniqueIndexChecker](uniqueindexchecker)
+  * [ForeignKeyChecker](foreignkeychecker)
+  * [MissingUniqueIndexChecker](missinguniqueindexchecker)
+  * [MissingIndexChecker](missingindexchecker)
+  * [PrimaryKeyTypeChecker](primarykeytypechecker)
+  * [ForeignKeyTypeChecker](foreignkeytypechecker)
+  * [RedundantIndexChecker](redundantindexchecker)
+  * [RedundantUniqueIndexChecker](redundantuniqueindexchecker)
