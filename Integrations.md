@@ -1,1 +1,0 @@
-Currently, we provide integration with [overcommit](https://github.com/sds/overcommit) only but please share your ideas or contribute to add more integrations.
