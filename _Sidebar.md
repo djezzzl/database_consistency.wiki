@@ -6,7 +6,7 @@
   * [Generate TODO](generate-todo)
   * [Multiple configuration](multiple-configuration)
 * [Auto correction](auto-correction)
-* [Integrations](integrations)
+* Integrations
   * [Overcommit](overcommit)
 * Checkers
   * [ColumnPresenceChecker](columnpresencechecker)
