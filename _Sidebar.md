@@ -3,3 +3,4 @@
 * [How to run?](how-to-run%3F)
   * [Non Rails projects](non-rails-projects)
 * [Configuration](configuration)
+  * [Generate TODO](generate-todo)
