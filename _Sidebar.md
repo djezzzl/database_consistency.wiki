@@ -5,3 +5,4 @@
 * [Configuration](configuration)
   * [Generate TODO](generate-todo)
   * [Multiple configuration](multiple-configuration)
+* [Auto correction](auto-correction)
