@@ -8,3 +8,5 @@
 * [Auto correction](auto-correction)
 * [Integrations](integrations)
   * [Overcommit](overcommit)
+* Checkers
+  * [ColumnPresenceChecker](columnpresencechecker)
