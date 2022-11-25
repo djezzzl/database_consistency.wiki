@@ -4,3 +4,4 @@
   * [Non Rails projects](non-rails-projects)
 * [Configuration](configuration)
   * [Generate TODO](generate-todo)
+  * [Multiple configuration](multiple-configuration)
