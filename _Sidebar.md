@@ -20,4 +20,5 @@
   * [ForeignKeyTypeChecker](foreignkeytypechecker)
   * [RedundantIndexChecker](redundantindexchecker)
   * [RedundantUniqueIndexChecker](redundantuniqueindexchecker)
+* [FAQ](faq)
 * [Development](development)
