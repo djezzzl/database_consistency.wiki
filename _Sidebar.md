@@ -20,5 +20,6 @@
   * [ForeignKeyTypeChecker](foreignkeytypechecker)
   * [RedundantIndexChecker](redundantindexchecker)
   * [RedundantUniqueIndexChecker](redundantuniqueindexchecker)
+  * [EnumTypeChecker](enumtypechecker)
 * [FAQ](faq)
 * [Development](development)
