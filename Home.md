@@ -17,6 +17,7 @@ Read for more info:
   * [NullConstraintChecker](nullconstraintchecker)
   * [UniqueIndexChecker](uniqueindexchecker)
   * [ForeignKeyChecker](foreignkeychecker)
+  * [ForeignKeyCascadeChecker](foreignkeycascadechecker)
   * [MissingUniqueIndexChecker](missinguniqueindexchecker)
   * [MissingIndexChecker](missingindexchecker)
   * [PrimaryKeyTypeChecker](primarykeytypechecker)
