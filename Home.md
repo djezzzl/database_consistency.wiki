@@ -24,4 +24,8 @@ Read for more info:
   * [ForeignKeyTypeChecker](foreignkeytypechecker)
   * [RedundantIndexChecker](redundantindexchecker)
   * [RedundantUniqueIndexChecker](redundantuniqueindexchecker)
+  * [EnumTypeChecker](enumtypechecker)
+  * [ForeignKeyCascadeChecker](foreignkeycascadechecker)
+  * [EnumValueChecker](enumvaluechecker)
+  * [CaseSensitiveUniqueValidationChecker](casesensitiveuniquevalidationchecker)
 * [Development](development)
