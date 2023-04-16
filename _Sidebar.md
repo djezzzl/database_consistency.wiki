@@ -24,5 +24,6 @@
   * [ForeignKeyCascadeChecker](foreignkeycascadechecker)
   * [EnumValueChecker](enumvaluechecker)
   * [CaseSensitiveUniqueValidationChecker](casesensitiveuniquevalidationchecker)
+  * [ThreeStateBooleanChecker](threestatebooleanchecker)
 * [FAQ](faq)
 * [Development](development)
