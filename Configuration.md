@@ -39,15 +39,6 @@ Country:
     MissingIndexChecker:
       enabled: true
 
-# Configuration supports * (asterick) which is converted to `.*` and wrapped by Regexp.  
-# This can help you keep your configuration smaller and cleaner.
-Namespace*: # models with this prefix (except those that have precise definitions without regexp) will follow this configuration
-  enabled: false
-
-Account:
-  *_at: # columns with this suffix (except those that have precise definitions without regexp) will follow this configuration
-    enabled: false
-
 # Can be compact (example), "enabled: true" is default
 # User:
 #   phone:
@@ -58,6 +49,14 @@ Account:
 # Company:
 #   enabled: false
 
+# Configuration supports * (asterick) which is converted to `.*` and wrapped by Regexp.  
+# This can help you keep your configuration smaller and cleaner.
+Namespace*: # models with this prefix (except those that have precise definitions without regexp) will follow this configuration
+  enabled: false
+
+Account:
+  *_at: # columns with this suffix (except those that have precise definitions without regexp) will follow this configuration
+    enabled: false
 
 # Concerns can be emulated using YAML's anchors and aliases
 
