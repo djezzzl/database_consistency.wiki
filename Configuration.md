@@ -49,8 +49,9 @@ Country:
 # Company:
 #   enabled: false
 
-# Configuration supports * (asterick) which is converted to `.*` and wrapped by Regexp.  
+# Since version 1.7.10 configuration supports * (asterick) which is converted to `.*` and wrapped by Regexp.  
 # This can help you keep your configuration smaller and cleaner.
+
 Namespace*: # models with this prefix (except those that have precise definitions without regexp) will follow this configuration
   enabled: false
 
