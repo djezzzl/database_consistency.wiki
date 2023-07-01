@@ -5,6 +5,7 @@
 * [Configuration](configuration)
   * [Generate TODO](generate-todo)
   * [Multiple configuration](multiple-configuration)
+  * [Regexp support in configuration)(regexp-support-in-configuration)
 * [Auto correction](auto-correction)
 * Integrations
   * [Overcommit](overcommit)
