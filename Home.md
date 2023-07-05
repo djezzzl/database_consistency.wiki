@@ -9,6 +9,7 @@ Read for more info:
   * [Generate TODO](generate-todo)
   * [Multiple configuration](multiple-configuration)
   * [Regexp support in configuration](regexp-support-in-configuration)
+  * [Disable per database connection](disable-per-database-connection)
 * [Auto correction](auto-correction)
 * Integrations
   * [Overcommit](overcommit)
