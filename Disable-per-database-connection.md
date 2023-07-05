@@ -1,4 +1,4 @@
-Given the `database.yml` configuration as follows:
+Since DatabaseConsistency version 1.7.12, given the `database.yml` configuration as follows:
 
 ```yml
 development:
