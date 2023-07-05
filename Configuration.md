@@ -5,7 +5,7 @@ DatabaseConsistencySettings:
   color: true # Brings color tags to console output. 
   log_level: DEBUG # Sets the log level. DEBUG outputs all checks including those that successfully passed. 
 
-# Configures database connections.
+# Configures database connections since version 1.7.12.
 DatabaseConsistencyDatabases:
   # Database connection name listed in database.yml.
   secondary:
