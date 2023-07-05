@@ -1,0 +1,24 @@
+Given the `database.yml` configuration as follows:
+
+```yml
+development:
+  primary:
+    <<: *default
+    database: db/development.sqlite3
+  secondary:
+    <<: *default
+    database: db/development_secondary.sqlite3
+    migrations_paths: db/migrate_secondary
+```
+
+It is possible to disable all checks at once for the entire connection.
+
+Just add the following configuration to your `.database_consistency.yml`
+
+```yml
+# Configures database connections.
+DatabaseConsistencyDatabases:
+  # Database connection name listed in database.yml.
+  secondary:
+    enabled: false # disables any check for +secondary+ database.
+```
