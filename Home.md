@@ -30,4 +30,5 @@ Read for more info:
   * [EnumValueChecker](enumvaluechecker)
   * [CaseSensitiveUniqueValidationChecker](casesensitiveuniquevalidationchecker)
   * [ThreeStateBooleanChecker](threestatebooleanchecker)
+  * [MissingAssociationClassChecker](missingassociationclasschecker)
 * [Development](development)
