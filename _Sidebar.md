@@ -28,5 +28,6 @@
   * [CaseSensitiveUniqueValidationChecker](casesensitiveuniquevalidationchecker)
   * [ThreeStateBooleanChecker](threestatebooleanchecker)
   * [MissingAssociationClassChecker](missingassociationclasschecker)
+  * [MissingTableChecker](missingtablechecker)
 * [FAQ](faq)
 * [Development](development)
