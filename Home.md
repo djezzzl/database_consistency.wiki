@@ -31,4 +31,5 @@ Read for more info:
   * [CaseSensitiveUniqueValidationChecker](casesensitiveuniquevalidationchecker)
   * [ThreeStateBooleanChecker](threestatebooleanchecker)
   * [MissingAssociationClassChecker](missingassociationclasschecker)
+  * [MissingTableChecker](missingtablechecker)
 * [Development](development)
