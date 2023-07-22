@@ -32,4 +32,5 @@ Read for more info:
   * [ThreeStateBooleanChecker](threestatebooleanchecker)
   * [MissingAssociationClassChecker](missingassociationclasschecker)
   * [MissingTableChecker](missingtablechecker)
+  * [ImplicitOrderingChecker](implicitorderingchecker)
 * [Development](development)
