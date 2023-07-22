@@ -29,5 +29,6 @@
   * [ThreeStateBooleanChecker](threestatebooleanchecker)
   * [MissingAssociationClassChecker](missingassociationclasschecker)
   * [MissingTableChecker](missingtablechecker)
+  * [ImplicitOrderingChecker](implicitorderingchecker)
 * [FAQ](faq)
 * [Development](development)
