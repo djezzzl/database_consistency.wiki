@@ -13,6 +13,7 @@ Read for more info:
 * [Auto correction](auto-correction)
 * Integrations
   * [Overcommit](overcommit)
+* [Implementing Custom Checker](custom-checker)
 * Checkers
   * [ColumnPresenceChecker](columnpresencechecker)
   * [LengthConstraintChecker](lengthconstraintchecker)
