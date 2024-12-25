@@ -10,6 +10,7 @@
 * [Auto correction](auto-correction)
 * Integrations
   * [Overcommit](overcommit)
+* [Implementing Custom Checker](custom-checker)
 * Checkers
   * [ColumnPresenceChecker](columnpresencechecker)
   * [LengthConstraintChecker](lengthconstraintchecker)
@@ -27,7 +28,6 @@
   * [EnumValueChecker](enumvaluechecker)
   * [CaseSensitiveUniqueValidationChecker](casesensitiveuniquevalidationchecker)
   * [ThreeStateBooleanChecker](threestatebooleanchecker)
-  * [Custom Checker](customchecker)
   * [MissingAssociationClassChecker](missingassociationclasschecker)
   * [MissingTableChecker](missingtablechecker)
   * [ImplicitOrderingChecker](implicitorderingchecker)
