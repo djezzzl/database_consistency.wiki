@@ -27,6 +27,7 @@
   * [EnumValueChecker](enumvaluechecker)
   * [CaseSensitiveUniqueValidationChecker](casesensitiveuniquevalidationchecker)
   * [ThreeStateBooleanChecker](threestatebooleanchecker)
+  * [Custom Checker](customchecker)
   * [MissingAssociationClassChecker](missingassociationclasschecker)
   * [MissingTableChecker](missingtablechecker)
   * [ImplicitOrderingChecker](implicitorderingchecker)
