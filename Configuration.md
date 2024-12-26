@@ -36,9 +36,12 @@ User:
     enabled: true
     NullConstraintChecker:
       enabled: true
-  name+email:
+  name+email: # index can be specified by its columns in some checkers
     MissingUniqueIndexChecker:
       enabled: true
+  index_users_on_less_password_token: # index can be specified by its name for some checkers
+    UniqueIndexChecker:
+      enabled: false
 
 Country:
   users:
