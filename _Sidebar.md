@@ -31,5 +31,6 @@
   * [MissingAssociationClassChecker](missingassociationclasschecker)
   * [MissingTableChecker](missingtablechecker)
   * [ImplicitOrderingChecker](implicitorderingchecker)
+  * [MissingDependentDestroyChecker](missingdependentdestroychecker)
 * [FAQ](faq)
 * [Development](development)
