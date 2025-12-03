@@ -34,4 +34,5 @@ Read for more info:
   * [MissingAssociationClassChecker](missingassociationclasschecker)
   * [MissingTableChecker](missingtablechecker)
   * [ImplicitOrderingChecker](implicitorderingchecker)
+  * [MissingDependentDestroyChecker](missingdependentdestroychecker)
 * [Development](development)
